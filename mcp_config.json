@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "upbank-mcp": {
+      "serverUrl": "https://mcp.up.com.au/mcp"
+    },
+    "upbank-api": {
+      "command": "python3",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/upbank_api_mcp.py"
+      ],
+      "env": {
+        "UP_API_TOKEN": "${UP_API_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "UP_API_TOKEN",
+          "title": "Up Bank Personal Access Token",
+          "description": "Personal Access Token (starts with up:pat:) from the Up app (Swipe right > Data sharing > Personal Access Token). Enables the upbank-api MCP server for categories, tags, attachments, webhooks, and direct REST API queries.",
+          "link": "https://api.up.com.au/getting_started"
+        }
+      ]
+    }
+  }
+}

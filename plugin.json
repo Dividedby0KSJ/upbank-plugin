@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "upbank",
+  "displayName": "Up Bank",
+  "version": "1.0.0",
+  "description": "Connect to Up Bank's official read-only MCP server and the Up Banking REST API v1 for balances, transactions, categories, tags, attachments, and webhooks.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check my Up Bank account and Saver balances",
+    "Summarize my spending this month by category",
+    "Tag and recategorize my recent uncategorized transactions via the Up API"
+  ],
+  "author": "Kieren St James",
+  "homepage": "https://up.com.au/mcp/connection-guides/",
+  "repository": "https://github.com/Dividedby0KSJ/upbank-plugin",
+  "license": "MIT",
+  "keywords": [
+    "up",
+    "upbank",
+    "banking",
+    "finance",
+    "mcp",
+    "transactions",
+    "australia"
+  ]
+}
